@@ -1,0 +1,1124 @@
+{
+  "backup_time": "2025-09-03T23:10:11.964966",
+  "books": [
+    {
+      "id": 1,
+      "title": "红楼梦",
+      "author": "曹雪芹",
+      "description": "中国古典四大名著之一，描写贾宝玉、林黛玉等人的爱情悲剧。",
+      "price": 45.0,
+      "stock": 100,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807426"
+    },
+    {
+      "id": 2,
+      "title": "西游记",
+      "author": "吴承恩",
+      "description": "讲述孙悟空保护唐僧西天取经的神话故事。",
+      "price": 42.0,
+      "stock": 120,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807430"
+    },
+    {
+      "id": 3,
+      "title": "水浒传",
+      "author": "施耐庵",
+      "description": "描写108位梁山好汉的英雄传奇故事。",
+      "price": 40.0,
+      "stock": 90,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807430"
+    },
+    {
+      "id": 4,
+      "title": "三国演义",
+      "author": "罗贯中",
+      "description": "以三国时期为背景的历史演义小说。",
+      "price": 38.0,
+      "stock": 110,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807431"
+    },
+    {
+      "id": 5,
+      "title": "平凡的世界",
+      "author": "路遥",
+      "description": "描写改革开放初期农村青年奋斗历程的现实主义小说。",
+      "price": 35.0,
+      "stock": 80,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807431"
+    },
+    {
+      "id": 6,
+      "title": "活着",
+      "author": "余华",
+      "description": "讲述一个人一生的苦难历程，展现生命的坚韧。",
+      "price": 32.0,
+      "stock": 95,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807431"
+    },
+    {
+      "id": 7,
+      "title": "围城",
+      "author": "钱钟书",
+      "description": "以幽默讽刺的笔调描写知识分子的生活。",
+      "price": 36.0,
+      "stock": 75,
+      "category": "小说",
+      "create_time": "2025-09-01T16:57:09.807432"
+    },
+    {
+      "id": 8,
+      "title": "三体",
+      "author": "刘慈欣",
+      "description": "描述地球文明与三体文明接触的科幻史诗。",
+      "price": 48.0,
+      "stock": 150,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807432"
+    },
+    {
+      "id": 9,
+      "title": "黑暗森林",
+      "author": "刘慈欣",
+      "description": "三体系列第二部，揭示宇宙文明间的黑暗法则。",
+      "price": 50.0,
+      "stock": 130,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807432"
+    },
+    {
+      "id": 10,
+      "title": "死神永生",
+      "author": "刘慈欣",
+      "description": "三体系列完结篇，探讨文明的终极命运。",
+      "price": 52.0,
+      "stock": 125,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807433"
+    },
+    {
+      "id": 11,
+      "title": "流浪地球",
+      "author": "刘慈欣",
+      "description": "地球面临太阳危机，人类带着地球流浪宇宙。",
+      "price": 35.0,
+      "stock": 100,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807433"
+    },
+    {
+      "id": 12,
+      "title": "银河系漫游指南",
+      "author": "道格拉斯·亚当斯",
+      "description": "幽默的太空冒险科幻小说。",
+      "price": 42.0,
+      "stock": 85,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807433"
+    },
+    {
+      "id": 13,
+      "title": "基地",
+      "author": "艾萨克·阿西莫夫",
+      "description": "描述银河帝国衰落与基地崛起的科幻经典。",
+      "price": 45.0,
+      "stock": 90,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807433"
+    },
+    {
+      "id": 14,
+      "title": "沙丘",
+      "author": "弗兰克·赫伯特",
+      "description": "在沙漠星球上展开的政治与宗教斗争。",
+      "price": 55.0,
+      "stock": 70,
+      "category": "科幻",
+      "create_time": "2025-09-01T16:57:09.807434"
+    },
+    {
+      "id": 15,
+      "title": "魔戒：护戒使者",
+      "author": "J.R.R.托尔金",
+      "description": "中土世界的奇幻冒险史诗第一部。",
+      "price": 58.0,
+      "stock": 80,
+      "category": "奇幻",
+      "create_time": "2025-09-01T16:57:09.807434"
+    },
+    {
+      "id": 16,
+      "title": "哈利·波特与魔法石",
+      "author": "J.K.罗琳",
+      "description": "小巫师哈利·波特的魔法世界冒险开始。",
+      "price": 39.0,
+      "stock": 200,
+      "category": "奇幻",
+      "create_time": "2025-09-01T16:57:09.807434"
+    },
+    {
+      "id": 17,
+      "title": "权力的游戏",
+      "author": "乔治·R·R·马丁",
+      "description": "维斯特洛大陆上的权力斗争与龙的传说。",
+      "price": 65.0,
+      "stock": 95,
+      "category": "奇幻",
+      "create_time": "2025-09-01T16:57:09.807434"
+    },
+    {
+      "id": 18,
+      "title": "纳尼亚传奇：狮子、女巫和魔衣橱",
+      "author": "C.S.刘易斯",
+      "description": "孩子们进入神奇的纳尼亚世界。",
+      "price": 35.0,
+      "stock": 110,
+      "category": "奇幻",
+      "create_time": "2025-09-01T16:57:09.807435"
+    },
+    {
+      "id": 19,
+      "title": "霍比特人",
+      "author": "J.R.R.托尔金",
+      "description": "比尔博·巴金斯的意外冒险之旅。",
+      "price": 42.0,
+      "stock": 85,
+      "category": "奇幻",
+      "create_time": "2025-09-01T16:57:09.807435"
+    },
+    {
+      "id": 20,
+      "title": "黑暗塔",
+      "author": "斯蒂芬·金",
+      "description": "枪侠罗兰寻找黑暗塔的史诗旅程。",
+      "price": 48.0,
+      "stock": 75,
+      "category": "奇幻",
+      "create_time": "2025-09-01T16:57:09.807435"
+    },
+    {
+      "id": 21,
+      "title": "福尔摩斯探案集",
+      "author": "阿瑟·柯南·道尔",
+      "description": "经典侦探小说，夏洛克·福尔摩斯的推理故事。",
+      "price": 45.0,
+      "stock": 120,
+      "category": "悬疑",
+      "create_time": "2025-09-01T16:57:09.807435"
+    },
+    {
+      "id": 22,
+      "title": "东方快车谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "description": "波洛侦探在东方快车上破解的密室杀人案。",
+      "price": 38.0,
+      "stock": 100,
+      "category": "悬疑",
+      "create_time": "2025-09-01T16:57:09.807436"
+    },
+    {
+      "id": 23,
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "description": "孤岛上的连环杀人案，悬疑推理经典。",
+      "price": 36.0,
+      "stock": 95,
+      "category": "悬疑",
+      "create_time": "2025-09-01T16:57:09.807436"
+    },
+    {
+      "id": 24,
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "description": "跨越19年的爱情与罪恶交织的推理小说。",
+      "price": 42.0,
+      "stock": 110,
+      "category": "悬疑",
+      "create_time": "2025-09-01T16:57:09.807436"
+    },
+    {
+      "id": 25,
+      "title": "嫌疑人X的献身",
+      "author": "东野圭吾",
+      "description": "数学天才为邻居设计完美犯罪的推理故事。",
+      "price": 39.0,
+      "stock": 105,
+      "category": "悬疑",
+      "create_time": "2025-09-01T16:57:09.807437"
+    },
+    {
+      "id": 26,
+      "title": "解忧杂货店",
+      "author": "东野圭吾",
+      "description": "神奇杂货店连接过去与未来的温暖故事。",
+      "price": 35.0,
+      "stock": 130,
+      "category": "悬疑",
+      "create_time": "2025-09-01T16:57:09.807437"
+    },
+    {
+      "id": 27,
+      "title": "史蒂夫·乔布斯传",
+      "author": "沃尔特·艾萨克森",
+      "description": "苹果公司创始人乔布斯的官方传记。",
+      "price": 68.0,
+      "stock": 80,
+      "category": "传记",
+      "create_time": "2025-09-01T16:57:09.807437"
+    },
+    {
+      "id": 28,
+      "title": "富兰克林自传",
+      "author": "本杰明·富兰克林",
+      "description": "美国开国元勋富兰克林的人生智慧。",
+      "price": 45.0,
+      "stock": 60,
+      "category": "传记",
+      "create_time": "2025-09-01T16:57:09.807437"
+    },
+    {
+      "id": 29,
+      "title": "居里夫人传",
+      "author": "艾芙·居里",
+      "description": "两次诺贝尔奖得主居里夫人的传奇人生。",
+      "price": 38.0,
+      "stock": 70,
+      "category": "传记",
+      "create_time": "2025-09-01T16:57:09.807438"
+    },
+    {
+      "id": 30,
+      "title": "林肯传",
+      "author": "戴尔·卡耐基",
+      "description": "美国第16任总统林肯的生平传记。",
+      "price": 42.0,
+      "stock": 65,
+      "category": "传记",
+      "create_time": "2025-09-01T16:57:09.807438"
+    },
+    {
+      "id": 31,
+      "title": "甘地自传",
+      "author": "圣雄甘地",
+      "description": "印度独立运动领袖甘地的自传。",
+      "price": 40.0,
+      "stock": 55,
+      "category": "传记",
+      "create_time": "2025-09-01T16:57:09.807438"
+    },
+    {
+      "id": 32,
+      "title": "拿破仑传",
+      "author": "埃米尔·路德维希",
+      "description": "法国皇帝拿破仑的传奇一生。",
+      "price": 48.0,
+      "stock": 75,
+      "category": "传记",
+      "create_time": "2025-09-01T16:57:09.807438"
+    },
+    {
+      "id": 33,
+      "title": "人类简史",
+      "author": "尤瓦尔·赫拉利",
+      "description": "从石器时代到21世纪的人类发展史。",
+      "price": 55.0,
+      "stock": 150,
+      "category": "历史",
+      "create_time": "2025-09-01T16:57:09.807439"
+    },
+    {
+      "id": 34,
+      "title": "未来简史",
+      "author": "尤瓦尔·赫拉利",
+      "description": "探讨人工智能时代人类的未来。",
+      "price": 58.0,
+      "stock": 120,
+      "category": "历史",
+      "create_time": "2025-09-01T16:57:09.807439"
+    },
+    {
+      "id": 35,
+      "title": "万历十五年",
+      "author": "黄仁宇",
+      "description": "以1587年为切入点分析明朝政治制度。",
+      "price": 42.0,
+      "stock": 90,
+      "category": "历史",
+      "create_time": "2025-09-01T16:57:09.807439"
+    },
+    {
+      "id": 36,
+      "title": "史记",
+      "author": "司马迁",
+      "description": "中国第一部纪传体通史，史学经典。",
+      "price": 65.0,
+      "stock": 70,
+      "category": "历史",
+      "create_time": "2025-09-01T16:57:09.807439"
+    },
+    {
+      "id": 37,
+      "title": "资治通鉴",
+      "author": "司马光",
+      "description": "中国古代编年体史书的代表作。",
+      "price": 78.0,
+      "stock": 50,
+      "category": "历史",
+      "create_time": "2025-09-01T16:57:09.807440"
+    },
+    {
+      "id": 38,
+      "title": "全球通史",
+      "author": "斯塔夫里阿诺斯",
+      "description": "从史前到21世纪的世界历史。",
+      "price": 88.0,
+      "stock": 60,
+      "category": "历史",
+      "create_time": "2025-09-01T16:57:09.807440"
+    },
+    {
+      "id": 39,
+      "title": "Python编程：从入门到实践",
+      "author": "埃里克·马瑟斯",
+      "description": "Python编程语言的入门教程。",
+      "price": 89.0,
+      "stock": 200,
+      "category": "科技",
+      "create_time": "2025-09-01T16:57:09.807440"
+    },
+    {
+      "id": 40,
+      "title": "深入理解计算机系统",
+      "author": "兰德尔·布莱恩特",
+      "description": "计算机系统的经典教材。",
+      "price": 128.0,
+      "stock": 80,
+      "category": "科技",
+      "create_time": "2025-09-01T16:57:09.807440"
+    },
+    {
+      "id": 41,
+      "title": "算法导论",
+      "author": "托马斯·科尔曼",
+      "description": "算法设计与分析的权威教材。",
+      "price": 158.0,
+      "stock": 60,
+      "category": "科技",
+      "create_time": "2025-09-01T16:57:09.807441"
+    },
+    {
+      "id": 42,
+      "title": "人工智能：一种现代方法",
+      "author": "斯图尔特·罗素",
+      "description": "人工智能领域的经典教材。",
+      "price": 168.0,
+      "stock": 70,
+      "category": "科技",
+      "create_time": "2025-09-01T16:57:09.807441"
+    },
+    {
+      "id": 43,
+      "title": "机器学习",
+      "author": "周志华",
+      "description": "机器学习的理论基础与实践方法。",
+      "price": 88.0,
+      "stock": 88,
+      "category": "科技",
+      "create_time": "2025-09-01T16:57:09.807441"
+    },
+    {
+      "id": 44,
+      "title": "数据结构与算法分析",
+      "author": "马克·艾伦·韦斯",
+      "description": "数据结构与算法的经典教材。",
+      "price": 98.0,
+      "stock": 78,
+      "category": "科技",
+      "create_time": "2025-09-01T16:57:09.807441"
+    },
+    {
+      "id": 45,
+      "title": "理想国",
+      "author": "柏拉图",
+      "description": "古希腊哲学家柏拉图的政治哲学代表作。",
+      "price": 45.0,
+      "stock": 78,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807442"
+    },
+    {
+      "id": 46,
+      "title": "尼各马可伦理学",
+      "author": "亚里士多德",
+      "description": "亚里士多德关于伦理学的经典著作。",
+      "price": 48.0,
+      "stock": 65,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807442"
+    },
+    {
+      "id": 47,
+      "title": "纯粹理性批判",
+      "author": "伊曼努尔·康德",
+      "description": "康德哲学的代表作，探讨认识论问题。",
+      "price": 68.0,
+      "stock": 50,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807442"
+    },
+    {
+      "id": 48,
+      "title": "存在与时间",
+      "author": "马丁·海德格尔",
+      "description": "20世纪最重要的哲学著作之一。",
+      "price": 78.0,
+      "stock": 40,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807442"
+    },
+    {
+      "id": 49,
+      "title": "论语",
+      "author": "孔子",
+      "description": "儒家经典，记录孔子及其弟子言行。",
+      "price": 35.0,
+      "stock": 121,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807443"
+    },
+    {
+      "id": 50,
+      "title": "道德经",
+      "author": "老子",
+      "description": "道家哲学的根本经典。",
+      "price": 32.0,
+      "stock": 96,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807443"
+    },
+    {
+      "id": 51,
+      "title": "沉思录",
+      "author": "马可·奥勒留",
+      "description": "古罗马皇帝的哲学思考录。",
+      "price": 38.0,
+      "stock": 90,
+      "category": "哲学",
+      "create_time": "2025-09-01T16:57:09.807443"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "admin": true,
+      "username": "admin",
+      "email": "admin@bookstore.com",
+      "password": "admin123"
+    },
+    {
+      "id": 2,
+      "admin": false,
+      "username": "user1",
+      "email": "user1@example.com",
+      "password": "user123"
+    },
+    {
+      "id": 3,
+      "admin": false,
+      "username": "user2",
+      "email": "user2@example.com",
+      "password": "user123"
+    }
+  ],
+  "addresses": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "recipient_name": "张三",
+      "phone": "1234",
+      "province": "山东",
+      "city": "枣庄",
+      "district": "滕州",
+      "detailed_address": "测试",
+      "postal_code": "",
+      "is_default": false,
+      "create_time": "2025-09-01T16:57:57.690130"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "recipient_name": "1",
+      "phone": "1",
+      "province": "1",
+      "city": "1",
+      "district": "11",
+      "detailed_address": "1",
+      "postal_code": "",
+      "is_default": false,
+      "create_time": "2025-09-01T17:17:17.381709"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "recipient_name": "2",
+      "phone": "2",
+      "province": "2",
+      "city": "2",
+      "district": "2",
+      "detailed_address": "2",
+      "postal_code": "",
+      "is_default": false,
+      "create_time": "2025-09-01T17:17:24.877633"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "recipient_name": "22",
+      "phone": "222",
+      "province": "2",
+      "city": "2",
+      "district": "2",
+      "detailed_address": "22",
+      "postal_code": "",
+      "is_default": false,
+      "create_time": "2025-09-01T17:17:34.090225"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "recipient_name": "222",
+      "phone": "2231",
+      "province": "adad",
+      "city": "ada",
+      "district": "dad",
+      "detailed_address": "adas",
+      "postal_code": "",
+      "is_default": true,
+      "create_time": "2025-09-01T17:17:46.339280"
+    }
+  ],
+  "cart_items": [],
+  "promotions": [
+    {
+      "id": 1,
+      "name": "惊喜大酬宾",
+      "description": "",
+      "type": "special_price",
+      "value": "15",
+      "create_time": "2025-09-01T17:21:44.165220"
+    },
+    {
+      "id": 2,
+      "name": "惊喜大酬宾",
+      "description": "",
+      "type": "special_price",
+      "value": "18",
+      "create_time": "2025-09-01T17:22:31.969658"
+    },
+    {
+      "id": 3,
+      "name": "超绝降价",
+      "description": "",
+      "type": "discount",
+      "value": "0.8",
+      "create_time": "2025-09-01T17:22:59.870308"
+    }
+  ],
+  "viewing_history": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "book_id": 50,
+      "viewed_at": "2025-09-03T15:03:08.169696"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "book_id": 49,
+      "viewed_at": "2025-09-03T15:05:13.598191"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "book_id": 45,
+      "viewed_at": "2025-09-03T13:52:24.386817"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "book_id": 43,
+      "viewed_at": "2025-09-03T13:36:08.139135"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "book_id": 44,
+      "viewed_at": "2025-09-03T13:51:57.016800"
+    },
+    {
+      "id": 6,
+      "user_id": 2,
+      "book_id": 19,
+      "viewed_at": "2025-09-01T17:25:57.876162"
+    },
+    {
+      "id": 7,
+      "user_id": 2,
+      "book_id": 13,
+      "viewed_at": "2025-09-01T17:26:00.046372"
+    },
+    {
+      "id": 8,
+      "user_id": 2,
+      "book_id": 1,
+      "viewed_at": "2025-09-01T17:26:03.675760"
+    },
+    {
+      "id": 9,
+      "user_id": 2,
+      "book_id": 40,
+      "viewed_at": "2025-09-03T12:08:47.358678"
+    },
+    {
+      "id": 10,
+      "user_id": 2,
+      "book_id": 34,
+      "viewed_at": "2025-09-01T17:26:09.110213"
+    },
+    {
+      "id": 11,
+      "user_id": 3,
+      "book_id": 49,
+      "viewed_at": "2025-09-01T17:26:55.189268"
+    },
+    {
+      "id": 12,
+      "user_id": 3,
+      "book_id": 50,
+      "viewed_at": "2025-09-01T17:26:59.158306"
+    },
+    {
+      "id": 13,
+      "user_id": 3,
+      "book_id": 51,
+      "viewed_at": "2025-09-01T17:27:01.086746"
+    },
+    {
+      "id": 14,
+      "user_id": 2,
+      "book_id": 48,
+      "viewed_at": "2025-09-02T00:37:11.273038"
+    },
+    {
+      "id": 15,
+      "user_id": 2,
+      "book_id": 47,
+      "viewed_at": "2025-09-02T00:37:18.917532"
+    },
+    {
+      "id": 16,
+      "user_id": 2,
+      "book_id": 51,
+      "viewed_at": "2025-09-03T13:32:00.737127"
+    },
+    {
+      "id": 17,
+      "user_id": 2,
+      "book_id": 42,
+      "viewed_at": "2025-09-03T14:07:37.680772"
+    }
+  ],
+  "book_images": [
+    {
+      "image_id": 1,
+      "book_id": 51,
+      "image_url": "/static/uploads/c9c25d2a-6f48-44f8-a8af-9ac8315001d6_csl.png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:06:03.755919"
+    },
+    {
+      "image_id": 2,
+      "book_id": 50,
+      "image_url": "/static/uploads/324665bd-dac7-4ab8-9cd0-aa784daff63d_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:06:23.704042"
+    },
+    {
+      "image_id": 3,
+      "book_id": 49,
+      "image_url": "/static/uploads/8e227add-c603-4ada-b1ac-3e0c07efc2da_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:06:57.219283"
+    },
+    {
+      "image_id": 4,
+      "book_id": 48,
+      "image_url": "/static/uploads/cb9eda4c-88c7-4c0a-b6a3-79aa80691db4_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:07:07.919564"
+    },
+    {
+      "image_id": 5,
+      "book_id": 47,
+      "image_url": "/static/uploads/ef58b257-656a-4953-adb2-bd8cfc95d502_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:07:21.914118"
+    },
+    {
+      "image_id": 6,
+      "book_id": 46,
+      "image_url": "/static/uploads/6985713f-df60-4b6b-b88d-41d6f5e20b1e_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:07:39.110879"
+    },
+    {
+      "image_id": 7,
+      "book_id": 45,
+      "image_url": "/static/uploads/921c833e-98f2-43fe-a7f2-33d1266a1614_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:08:35.410289"
+    },
+    {
+      "image_id": 8,
+      "book_id": 44,
+      "image_url": "/static/uploads/55e79e23-3c7d-4739-aadf-4a7468df804c_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:08:48.206905"
+    },
+    {
+      "image_id": 9,
+      "book_id": 43,
+      "image_url": "/static/uploads/bec53057-6361-4c80-b061-cee0966a20e2_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:09:04.186935"
+    },
+    {
+      "image_id": 10,
+      "book_id": 42,
+      "image_url": "/static/uploads/be170688-a5b1-4afa-9ba2-be11800ed30c_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:09:11.977905"
+    },
+    {
+      "image_id": 11,
+      "book_id": 41,
+      "image_url": "/static/uploads/7f1f9f54-3f43-4bfd-a7bc-cd5cb228cf54_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:09:36.432811"
+    },
+    {
+      "image_id": 12,
+      "book_id": 24,
+      "image_url": "/static/uploads/9de72890-a78a-4912-842f-fed242b623ee_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:10:10.983405"
+    },
+    {
+      "image_id": 13,
+      "book_id": 22,
+      "image_url": "/static/uploads/981a106a-38b3-47b3-99bb-ebc91eab22dd_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:10:26.088748"
+    },
+    {
+      "image_id": 14,
+      "book_id": 21,
+      "image_url": "/static/uploads/816d099b-4817-43f6-b928-0e74c0fc042b_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:10:38.165511"
+    },
+    {
+      "image_id": 15,
+      "book_id": 28,
+      "image_url": "/static/uploads/0c05c476-6737-4c72-b13e-03de0c7df863_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:10:55.004129"
+    },
+    {
+      "image_id": 16,
+      "book_id": 26,
+      "image_url": "/static/uploads/26744793-41fb-445e-86e1-3137a0ea34c6_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:11:07.012253"
+    },
+    {
+      "image_id": 17,
+      "book_id": 29,
+      "image_url": "/static/uploads/9775dbca-d759-44ef-a582-5ab5816502fd_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:11:23.254874"
+    },
+    {
+      "image_id": 18,
+      "book_id": 30,
+      "image_url": "/static/uploads/f22a6c17-56cf-46f8-8631-0901f9d8b0a9_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:11:40.529806"
+    },
+    {
+      "image_id": 19,
+      "book_id": 27,
+      "image_url": "/static/uploads/586ef035-ebb1-4e69-a314-40a4a5b1d38a_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:11:51.514162"
+    },
+    {
+      "image_id": 20,
+      "book_id": 23,
+      "image_url": "/static/uploads/01e7ad71-f449-4d68-b14c-5daf855e8631_png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:12:03.981696"
+    },
+    {
+      "image_id": 21,
+      "book_id": 25,
+      "image_url": "/static/uploads/0c4ce71e-a4cc-4b7c-854e-463b18f697e0_X_.png",
+      "sort_order": 0,
+      "create_time": "2025-09-01T17:12:14.476403"
+    },
+    {
+      "image_id": 22,
+      "book_id": 40,
+      "image_url": "/static/uploads/feb0e875-7d26-46ab-b3d0-8be79f3e2122_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:43:11.804385"
+    },
+    {
+      "image_id": 23,
+      "book_id": 39,
+      "image_url": "/static/uploads/46b92e52-35cb-49bc-afa7-be72d9320c78_Python_.png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:44:13.208106"
+    },
+    {
+      "image_id": 24,
+      "book_id": 38,
+      "image_url": "/static/uploads/5b834e71-024e-401f-986f-085b542166a3_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:44:21.587462"
+    },
+    {
+      "image_id": 25,
+      "book_id": 37,
+      "image_url": "/static/uploads/b343efaf-69b6-4fe5-b08b-055cb861daeb_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:44:30.715648"
+    },
+    {
+      "image_id": 27,
+      "book_id": 36,
+      "image_url": "/static/uploads/45677e65-afa8-4d78-95fb-6411ff83a2c3_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:45:13.840570"
+    },
+    {
+      "image_id": 28,
+      "book_id": 35,
+      "image_url": "/static/uploads/16bedf73-f10d-4c13-8aba-dc3c130dd45b_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:45:30.718303"
+    },
+    {
+      "image_id": 29,
+      "book_id": 34,
+      "image_url": "/static/uploads/0213175a-4d40-4190-8d1e-906ead40fd90_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:45:39.486959"
+    },
+    {
+      "image_id": 30,
+      "book_id": 33,
+      "image_url": "/static/uploads/576eaecf-373b-4f76-8a60-2c624c1f1c6e_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:45:47.407206"
+    },
+    {
+      "image_id": 31,
+      "book_id": 32,
+      "image_url": "/static/uploads/7c9841b5-7f2c-4031-ad84-6f18348903a0_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:45:55.360335"
+    },
+    {
+      "image_id": 32,
+      "book_id": 31,
+      "image_url": "/static/uploads/c5c1dbc6-45a2-40e2-96cd-489e47cf2ba6_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T12:46:21.701428"
+    },
+    {
+      "image_id": 33,
+      "book_id": 20,
+      "image_url": "/static/uploads/ab52e7c6-bec2-4051-869f-6c1939b60456_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:06:52.945029"
+    },
+    {
+      "image_id": 34,
+      "book_id": 19,
+      "image_url": "/static/uploads/43f99d7c-14b4-440b-8fc9-30f9b4fe4a5c_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:07:01.114173"
+    },
+    {
+      "image_id": 35,
+      "book_id": 18,
+      "image_url": "/static/uploads/b9e865d2-4c8f-4954-a764-3d72c11a3468_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:07:10.831081"
+    },
+    {
+      "image_id": 36,
+      "book_id": 17,
+      "image_url": "/static/uploads/7fb56bba-0eff-451e-8778-a657289d1d42_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:07:29.373491"
+    },
+    {
+      "image_id": 37,
+      "book_id": 16,
+      "image_url": "/static/uploads/fd183c7e-a688-4564-a049-2bcf41cfb7ec_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:07:42.344211"
+    },
+    {
+      "image_id": 38,
+      "book_id": 15,
+      "image_url": "/static/uploads/c9381d03-51d6-4f19-abdf-98342dc28f6e_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:07:53.360498"
+    },
+    {
+      "image_id": 39,
+      "book_id": 14,
+      "image_url": "/static/uploads/938c8996-a00a-4e5b-8ad2-f7e18b9529dd_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:04.493636"
+    },
+    {
+      "image_id": 40,
+      "book_id": 13,
+      "image_url": "/static/uploads/3964da61-35bc-49d4-93f9-031de0fdf2d5_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:15.497485"
+    },
+    {
+      "image_id": 41,
+      "book_id": 12,
+      "image_url": "/static/uploads/219dbed9-79cf-4813-8480-c34635e1fdad_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:24.180653"
+    },
+    {
+      "image_id": 42,
+      "book_id": 11,
+      "image_url": "/static/uploads/fd769146-5db8-47eb-8823-1fb7c187a4dd_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:36.632346"
+    },
+    {
+      "image_id": 43,
+      "book_id": 10,
+      "image_url": "/static/uploads/495b63d1-6cfd-424f-b461-a6fc98dce351_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:43.663885"
+    },
+    {
+      "image_id": 44,
+      "book_id": 9,
+      "image_url": "/static/uploads/0a86b36a-2494-4e5c-aafa-240c412aead9_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:50.402655"
+    },
+    {
+      "image_id": 45,
+      "book_id": 8,
+      "image_url": "/static/uploads/67c4d73d-cb5d-4686-82c2-821750632f6a_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:08:57.317377"
+    },
+    {
+      "image_id": 46,
+      "book_id": 7,
+      "image_url": "/static/uploads/79039036-cacf-484d-a89a-e4ca4b639145_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:07.280394"
+    },
+    {
+      "image_id": 47,
+      "book_id": 6,
+      "image_url": "/static/uploads/573270e9-b941-4b0c-a8c1-0717a426089c_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:17.059938"
+    },
+    {
+      "image_id": 48,
+      "book_id": 5,
+      "image_url": "/static/uploads/5943b019-907f-4e55-b565-c751425adbcc_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:27.793792"
+    },
+    {
+      "image_id": 49,
+      "book_id": 4,
+      "image_url": "/static/uploads/8b02b076-9525-4045-9e19-f698fd58e7bc_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:34.209046"
+    },
+    {
+      "image_id": 50,
+      "book_id": 3,
+      "image_url": "/static/uploads/f115d449-a0e7-4930-8589-2693ebbcce0d_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:40.755127"
+    },
+    {
+      "image_id": 51,
+      "book_id": 2,
+      "image_url": "/static/uploads/be0d796f-ac06-4fff-940f-452d65b2e4e1_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:47.193065"
+    },
+    {
+      "image_id": 52,
+      "book_id": 1,
+      "image_url": "/static/uploads/b447abf5-c2dd-40dc-b77d-f1b8a499fbb2_png",
+      "sort_order": 0,
+      "create_time": "2025-09-03T13:09:57.209741"
+    }
+  ],
+  "book_promotions": [
+    {
+      "id": 1,
+      "book_id": 51,
+      "promotion_id": 1,
+      "start_time": "2025-09-01T17:21:14.161000",
+      "end_time": "2025-09-08T17:21:14.161000",
+      "is_active": true,
+      "create_time": "2025-09-01T17:21:44.167895"
+    },
+    {
+      "id": 2,
+      "book_id": 50,
+      "promotion_id": 2,
+      "start_time": "2025-09-01T17:22:23.988000",
+      "end_time": "2025-09-08T17:22:23.988000",
+      "is_active": true,
+      "create_time": "2025-09-01T17:22:31.970914"
+    },
+    {
+      "id": 3,
+      "book_id": 47,
+      "promotion_id": 3,
+      "start_time": "2025-09-01T17:22:50.970000",
+      "end_time": "2025-09-08T17:22:50.970000",
+      "is_active": true,
+      "create_time": "2025-09-01T17:22:59.870916"
+    }
+  ]
+}
